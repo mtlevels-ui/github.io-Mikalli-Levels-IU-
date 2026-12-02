@@ -1,0 +1,14 @@
+body {
+  background-color: #b30000;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+a {
+  color:white ;
+}
+
+img {
+  max-width: 100%;
+}
